@@ -1,18 +1,11 @@
-# React + Vite
+# Oblivion Quest Window Template
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a React + Vite application that I am creating for fun and as an exercise. This application allows you to create your own quest window from the legendary game TES IV Oblivion.
 
-Currently, two official plugins are available:
+To create the window, I used original textures from the game files, which are licensed, so I couldn't include them in this repository.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![alt text](/screenshot-1.jpg "App screenhot 1")
 
-## React Compiler
+![alt text](/screenshot-2.jpg "App screenhot 2")
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![alt text](/questCard.png "Downloaded png")
