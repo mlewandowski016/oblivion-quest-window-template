@@ -1,0 +1,144 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  color: #623122;
+  font-size: 2em;
+  justify-self: center;
+}
+
+.cardContent {
+  background-image: url(../assets/center_background.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  max-width: 934px;
+  max-height: 934px;
+}
+
+.edgeTop,
+.edgeBottom {
+  display: flex;
+}
+
+.cornerTopLeft {
+  background-image: url(../assets/top_left_corner.png);
+  width: 45px;
+  height: 45px;
+}
+
+.cornerBottomLeft {
+  background-image: url(../assets/bottom_left_corner.png);
+  width: 45px;
+  height: 45px;
+}
+
+.cornerTopRight {
+  background-image: url(../assets/top_right_corner.png);
+  width: 45px;
+  height: 45px;
+}
+
+.cornerBottomRight {
+  background-image: url(../assets/bottom_right_corner.png);
+  width: 45px;
+  height: 45px;
+}
+
+.edgeTop {
+  background-image: url(../assets/edge_top.png);
+  height: 45px;
+  width: 1024px;
+}
+
+.edgeBottom {
+  background-image: url(../assets/edge_bottom.png);
+  height: 45px;
+  width: 1024px;
+}
+
+.edgeLeft {
+  background-image: url(../assets/edge_left.png);
+  height: inherit;
+  width: 45px;
+}
+
+.edgeRight {
+  background-image: url(../assets/edge_right.png);
+  display: flex;
+  height: inherit;
+  width: 45px;
+}
+
+.frameRow {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+
+.header {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+
+.header h2 {
+  padding: 0;
+  margin: 0;
+  border-bottom: rgba(98, 49, 34, 0.2) solid 2px;
+  width: 80%;
+  font-weight: 500;
+}
+
+.titleRow {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  padding: 0.5em;
+  gap: 0.5em;
+}
+
+.title {
+  color: #35356b;
+}
+
+.date {
+  color: #a43629;
+  font-size: 0.8em;
+}
+
+.content {
+  padding: 0 0.5em 0 0.5em;
+}
+
+.content p {
+  margin: 0;
+  min-width: calc(934px - 1em);
+  text-wrap: wrap;
+  word-wrap: break-word;
+}
+
+.actions {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5em 0 1em 0;
+}
+
+.btn {
+  position: absolute;
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  border: 0;
+  background: none;
+  padding: 0 0.5em 0 0.5em;
+}
+
+.btn:hover {
+  background-image: url("../assets/msg_background_bottom.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  box-shadow: black 4px 4px;
+  border: #623122 solid 1px;
+}

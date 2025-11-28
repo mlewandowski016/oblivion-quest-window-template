@@ -1,0 +1,65 @@
+.form {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 2em 8em 0 8em;
+}
+
+.form > * {
+  width: 40%;
+}
+
+.description {
+  color: white;
+  font-size: 2em;
+}
+
+.description span {
+  color: red;
+}
+
+.editor {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.label {
+  color: white;
+  font-size: 2em;
+}
+
+.inputText {
+  height: 2.5em;
+  font-size: 1em;
+}
+
+.textarea {
+  resize: none;
+  font-size: 1.5em;
+}
+
+.button {
+  padding: 0.5em 1em;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.icons {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  justify-items: center;
+  gap: 8px;
+}
+
+.icon:hover {
+  transform: scale(2px);
+  margin: -2px;
+  cursor: pointer;
+}
